@@ -42,7 +42,7 @@
     "cypress-vite": "1.10.2",
     "start-server-and-test": "3.0.13",
     "typescript": "7.0.2",
-    "vite": "8.4.1",
+    "vite": "8.4.2",
     "wait-on": "9.5.1"
   }
 }
